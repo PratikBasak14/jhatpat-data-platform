@@ -1,0 +1,11 @@
+# secrets
+.env
+
+# data files
+*.csv
+*.parquet
+
+# mac and python junk
+.DS_Store
+__pycache__/
+.venv/
