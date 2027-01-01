@@ -14,4 +14,6 @@ All dates are reported in IST by order placed time. Source timestamps are UTC.
 
 ## Open questions for the business
 - Does net revenue need refunds and taxes removed?
-- Is an order delivered in exactly 10:00 on time? (This draft says yes.)
+- Is an order delivered in exactly 10:00 on time? 
+Measured in seconds (> 600)
+(This draft says yes.)
