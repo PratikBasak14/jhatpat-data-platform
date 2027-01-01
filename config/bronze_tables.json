@@ -1,0 +1,11 @@
+[
+  {"table": "customers", "format": "csv"},
+  {"table": "rider_location_pings", "format": "json"},
+  {"table": "dark_stores", "format": "csv"},
+  {"table": "order_items", "format": "csv"},
+  {"table": "payments", "format": "csv"},
+  {"table": "products", "format": "csv"},
+  {"table": "promotions", "format": "csv"},
+  {"table": "riders", "format": "csv"},
+  {"table": "store_inventory", "format": "csv"}
+  ]
